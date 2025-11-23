@@ -1,1 +1,1 @@
-# collage-calculus-
+College Calculus **with Python**
